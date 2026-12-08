@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>James ❤️ Emay</title>
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<canvas id="fx"></canvas><div id="hearts"></div>
+<div id="loader"><div class="bigheart">❤</div><p>A Little Something for You, Emay ❤️</p></div>
+<div id="gate" class="hide"><div class="glass gatebox">
+<h1 class="script">For Emay</h1><p>Enter our secret word</p>
+<input id="gpass" type="password" placeholder="Password" autocomplete="off"><p id="gerr" class="err"></p>
+<button class="btn" id="gbtn">Unlock</button><label class="chk"><input type="checkbox" id="gskip"> Skip this intro next time</label></div>
+<div id="env" class="hide"><div class="envelope" id="envelope"><div class="flap"></div><div class="letter"><p id="welcome"></p><button class="btn" id="enter">Open My Heart</button></div><div class="front"></div></div><p class="muted">Tap the envelope</p></div></div>
+<header id="nav"><a class="logo script" data-go="home" id="logo">James ❤️ Emay</a><nav id="menu"></nav>
+<button id="theme" title="Dark / light">◐</button><button id="burger">☰</button></header>
+<main>
+<section class="page on" id="p-home"><div class="hero"><p class="muted">Our story since</p><h1 class="script" id="hnames">James &amp; Emay ❤️</h1><p id="hsub" class="sub">Every day with you is my favorite chapter.</p><p id="hdate" class="muted"></p>
+<div class="counter" id="since"></div><div class="row"><button class="btn" data-go="story">Explore our love story</button><button class="btn ghost" id="surprise">Surprise me</button></div><p id="rquote" class="quote"></p></div>
+<h2>Next anniversary</h2><div class="counter" id="until"></div><h2>Gallery preview</h2><div class="grid" id="preview"></div></section>
+<section class="page" id="p-story"><h2>Our Love Story</h2><div id="timeline" class="timeline"></div></section>
+<section class="page" id="p-gallery"><h2>Our Memories</h2>
+<div class="bar"><input id="gsearch" placeholder="Search captions…"><select id="gcat"></select><label class="btn ghost">Upload photos<input type="file" id="gfile" accept="image/*" multiple hidden></label><button class="btn ghost" id="gfav">♡ Favorites</button><button class="btn" id="gshow">Slideshow</button></div>
+<p class="muted small">Photos are resized and stored in your browser's localStorage (about 5 MB total). Large collections may fill it; export a backup from Admin.</p>
+<div class="grid" id="grid"></div></section>
+<section class="page" id="p-letters"><h2>Love Letters</h2><div id="lettergrid" class="grid"></div></section>
+<section class="page" id="p-music"><h2>Our Songs</h2><div class="glass player"><div class="art" id="art">♪</div><h3 id="stitle">No song</h3><p id="sart" class="muted"></p>
+<input type="range" id="prog" value="0" max="100"><div class="row"><button id="shuf" class="ic">⇄</button><button id="prev" class="ic">⏮</button><button id="play" class="ic big">▶</button><button id="next" class="ic">⏭</button><button id="rep" class="ic">↻</button></div>
+<input type="range" id="vol" min="0" max="1" step=".05" value=".7"><div id="plist"></div></div></section>
+<section class="page" id="p-love"><h2>Daily Love</h2><div class="grid">
+<div class="glass card"><h3>Today's quote</h3><p id="dq"></p></div><div class="glass card"><h3>Good morning</h3><p id="dm"></p></div><div class="glass card"><h3>Goodnight</h3><p id="dn"></p></div>
+<div class="glass card"><h3>Reasons I love you <span id="rc" class="muted"></span></h3><p id="rr">Tap below</p><button class="btn" id="rb">Another reason</button></div>
+<div class="glass card"><h3>Compliment</h3><p id="cp">Tap below</p><button class="btn" id="cb">Tell me</button></div>
+<div class="glass card"><h3>Hug &amp; kiss</h3><p id="hk">Tap below</p><div class="row"><button class="btn" id="hug">Hug</button><button class="btn" id="kiss">Kiss</button></div></div>
+<div class="glass card"><h3>How much do I love you?</h3><p id="hm"></p><button class="btn" id="hmb">Show me</button></div>
+<div class="glass card"><h3>Secret message</h3><p id="sm"></p><button class="btn" id="smb">Reveal</button></div>
+<div class="glass card"><h3>Love calculator</h3><div class="row"><input id="n1" placeholder="Your name"><input id="n2" placeholder="Her name"></div><p id="lcr" class="bigp"></p><button class="btn" id="lcb">Calculate</button></div>
+<div class="glass card"><h3>Cute questions</h3><p id="qq">Tap below</p><button class="btn" id="qb">Ask me</button></div></div></section>
+<section class="page" id="p-surprises"><h2>Little Surprises</h2><div id="sgrid" class="grid"></div><div class="row"><button class="btn" id="srand">Pick one for me</button></div></section>
+<section class="page" id="p-games"><h2>Love Games</h2><div class="grid"><div class="glass card"><h3>How well do you know me?</h3><div id="quiz"></div></div>
+<div class="glass card"><h3>Catch my hearts</h3><p>Score: <b id="cscore">0</b> · Time: <b id="ctime">20</b></p><div id="arena"></div><button class="btn" id="cstart">Start</button></div>
+<div class="glass card"><h3>Scratch to reveal</h3><div class="scratchbox"><p id="sctext"></p><canvas id="scratch" width="280" height="120"></canvas></div><button class="btn ghost" id="scnew">New card</button></div></div></section>
+<section class="page" id="p-admin"><h2>Admin</h2><div id="alogin" class="glass card"><p>Enter admin password.</p><input id="apass" type="password"><button class="btn" id="abtn">Enter</button><p class="muted small">Note: this password only hides the editor. Anyone who can open the files can read or bypass it. It is a convenience, not security.</p></div><div id="apanel" class="hide"></div></section>
+</main>
+<footer><p class="script" id="foot">James ❤️ Emay</p><p class="muted small">Made with love · <a data-go="admin">admin</a></p></footer>
+<div id="modal" class="hide"><div class="glass mbox"><button id="mclose" class="ic">✕</button><div id="mbody"></div></div></div>
+<div id="lb" class="hide"><button id="lbx" class="ic">✕</button><button id="lbp" class="ic">‹</button><img id="lbi" alt=""><button id="lbn" class="ic">›</button><p id="lbc"></p><button id="lbf" class="ic">♡</button></div>
+<div id="toast"></div><button id="top" class="ic hide">↑</button><button id="fmusic" class="ic">♪</button>
+<script src="js/animations.js"></script><script src="js/app.js"></script><script src="js/gallery.js"></script><script src="js/music.js"></script><script src="js/games.js"></script><script src="js/admin.js"></script>
+</body></html>
